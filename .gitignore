@@ -7,3 +7,7 @@ __pycache__/
 *.pyc
 .venv/
 .ipynb_checkpoints/
+
+.idea/
+venv/
+dataset_*.txt
